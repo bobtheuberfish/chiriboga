@@ -1334,7 +1334,7 @@ class CorpAI {
 			  }
             } //upgrades
             else {
-              var preferredServer = this._preferredServerToUpgrade(
+              var preferredServer = this._bestServerToUpgrade(
                 corp.HQ.cards[i]
               );
               if (
@@ -2839,7 +2839,7 @@ class CorpAI {
 	  runner.tags = storedTags;
 	  corp.creditPool = storedCredits;
 	  corp.clickTracker = storedClicks;
-	  currentPhase.identifier == storedPhaseIdentifier;
+	  currentPhase.identifier = storedPhaseIdentifier;
 	  if (useWhenTaggedCard) return true;
 	  return false;
   }
